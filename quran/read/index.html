@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="paper">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>قراءة المصحف | نور الإسلام</title>
+<meta name="description" content="قارئ مصحف نور الإسلام بالرسم العثماني وخط المصحف المدني: 604 صفحات، تلاوة بأشهر القراء، تفسير لكل آية، علامات مرجعية وتتبع للحفظ، يعمل دون اتصال.">
+<link rel="stylesheet" href="../quran.css?v=230"><link rel="stylesheet" href="./noor-reader-v420.css?v=443"><link rel="stylesheet" href="./noor-reader-v440.css?v=483"><link rel="stylesheet" href="../../noor-shorts-slot-v450.css?v=450"><script src="../../noor-shorts-slot-v450.js?v=450" defer></script>
+<link rel="icon" href="../../icon.svg">
+<link rel="stylesheet" href="../quran-mobile-v422.css?v=422">
+</head>
+<body>
+<header class="qtop">
+ <a class="brand" href="../../" style="text-decoration:none"><svg viewBox="0 0 32 32" width="30" height="30" style="border-radius:50%" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#173d30" stroke="#c89c55" stroke-width="1.5"/><path d="M20.5 7.5a9.5 9.5 0 1 0 0 17 10.5 10.5 0 0 1 0-17z" fill="#c89c55"/></svg><span>نُورُ الإِسْلَامِ</span></a>
+ <nav><a href="../../">الرئيسية</a><a href="../">المصحف</a><a href="./" class="on">القراءة</a></nav>
+ <div class="qthemes" role="group" aria-label="الوضع البصري">
+  <button data-t="night">ليلي</button><button data-t="paper" class="on">ورقي</button><button data-t="emerald">زمردي</button>
+ </div>
+</header>
+<div class="mushaf-bar">
+ <span class="info" id="surahInfo">…</span>
+ <div class="navb">
+  <button id="prevP" title="الصفحة السابقة">‹ السابق</button>
+  <input id="pageIn" type="number" min="1" max="604" aria-label="رقم الصفحة">
+  <button id="goP">اذهب</button>
+  <button id="nextP" title="الصفحة التالية">التالي ›</button>
+  <button id="bmBtn" title="علامة مرجعية">☆</button>
+  <button id="memBtn" title="تحديد الصفحة كمحفوظة">محفوظة</button>
+ </div>
+</div>
+<div class="qprogress"><i id="prog"></i></div>
+<main class="page-frame" id="frame">
+ <div id="pageBody" class="qpage"></div>
+ <div class="pfoot">
+  <span id="juzL"></span>
+  <span class="pgnum" id="pgNum"></span>
+  <span class="acts"><button id="bmList">العلامات</button></span>
+ </div>
+</main>
+<div class="player" id="player">
+ <button class="pbtn main" id="playBtn" title="تشغيل/إيقاف">▶</button>
+ <button class="pbtn" id="prevA" title="الآية السابقة">⏮</button>
+ <button class="pbtn" id="nextA" title="الآية التالية">⏭</button>
+ <span class="now" id="nowPlay">اختر آية بالضغط عليها للاستماع</span>
+ <select id="reciter" aria-label="القارئ"></select>
+ <button class="pbtn" id="setBtn" title="إعدادات التلاوة">⚙</button>
+</div>
+<div class="psettings hidden" id="pset">
+ <h4>إعدادات التلاوة</h4>
+ <div class="row"><span>تكرار الآية</span><span id="repChips"></span></div>
+ <div class="row"><span>تمرير تلقائي</span><span id="spdChips"></span></div>
+ <div class="row"><span>حجم الخط</span><input type="range" id="fsz" min="20" max="46" step="1"></div>
+</div>
+<aside class="tafsir hidden" id="tafsir" aria-label="لوحة التفسير">
+ <div class="thead">
+  <b>التفسير</b>
+  <select id="tafSel"></select>
+  <span class="tnav"><button id="tPrev">‹</button><button id="tNext">›</button></span>
+  <button class="tclose" id="tClose">✕</button>
+ </div>
+ <div class="tbody" id="tBody"></div>
+</aside>
+<script src="../reader.js?v=230"></script>
+<script src="./noor-reader-v420.js?v=443" defer></script>
+<script src="./noor-reader-v440.js?v=445" defer></script>
+<link rel="stylesheet" href="https://noralislam.is-a.dev/noor-mobile-tools-v421.css?v=473"><script src="https://noralislam.is-a.dev/noor-mobile-tools-v421.js?v=473" defer></script></body>
+</html>
