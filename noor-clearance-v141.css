@@ -1,0 +1,45 @@
+/* v141: clearance so the fixed help dock never covers page content; svg sizing for new game icons */
+html body main{padding-bottom:190px!important}
+html body .na-ic svg{width:30px;height:30px;display:block}
+html body .na-ic{display:grid;place-items:center}
+
+html body .game-tab svg,html body .games-stats svg{width:16px;height:16px;vertical-align:-3px;margin-inline-end:2px}
+html body .game-tab{display:inline-flex;align-items:center;gap:5px}
+/* move help dock to lower-left on phones: Arabic headings/text are right-aligned and were covered by the dock */
+@media(max-width:600px){
+ html body .noor-help-dock{left:12px!important;right:auto!important;align-items:flex-start!important}
+ html body .noor-back-top{left:22px!important;bottom:132px!important}
+ html body #npComfort{left:14px!important;bottom:196px!important}
+ html body .noor-help-dock .noor-ask-panel{left:0!important;right:auto!important}
+}
+/* ask panel: readable header + focus stacking while open */
+html body:not(.dark) .noor-help-dock .noor-ask-head b{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body.dark .noor-ask-head b{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body:not(.dark) .noor-help-dock .noor-ask-head small{color:#dcebe2!important;-webkit-text-fill-color:#dcebe2!important}
+html body.dark .noor-ask-head small{color:#dcebe2!important;-webkit-text-fill-color:#dcebe2!important}
+body:has(#askPanel:not(.hidden)) .noor-back-top{display:none!important}
+body:has(#askPanel:not(.hidden)) #npComfort{display:none!important}
+html body .noor-help-dock:has(#askPanel:not(.hidden)){z-index:3000!important}
+/* page-head banner: restore horizontal padding (v98 zeroed it; glyph overhang was clipped by overflow:hidden) */
+html body #app .page-head{padding-right:20px!important;padding-left:20px!important}
+/* quran page on phones: reserve a left channel for the floating utility stack so it never covers ayat or result actions */
+@media(max-width:600px){
+ html body #app #quran.active{padding-left:58px!important;box-sizing:border-box!important}
+}
+
+/* v147: generalize the reserved left channel for the floating utility stack to every full-width page on phones (home keeps its full-bleed hero) */
+@media(max-width:600px){
+ html body #app .page.active:not(#home):not(#quran){padding-left:58px!important;box-sizing:border-box!important}
+}
+/* v147: with the reserved channel, two-column people grids become too narrow on phones; use one column */
+@media(max-width:600px){
+ html body #app .page.active:not(#home) .people-grid{grid-template-columns:1fr!important}
+}
+
+/* v155: gateway subtitle was nearly invisible */
+html body #noorWelcome .portal-inscription small{color:#fff !important;-webkit-text-fill-color:#fff !important;opacity:1 !important;text-shadow:none !important;font-size:11px !important;letter-spacing:0;font-weight:500;filter:none !important;mix-blend-mode:normal !important}
+
+/* v159: arena (games) text on dark cards must be readable */
+body #games .na-arena .na-card small,body #games .na-arena .na-card span,body #games .na-arena .na-hud small,body #games .na-arena .na-meta,body #games .na-arena .na-meta *,body #games .na-arena .na-foot,body #games .na-arena .na-q small{color:rgba(255,255,255,.88)!important;opacity:1!important}
+body #games .na-arena .eyebrow{background:transparent!important;color:#f2dca0!important;box-shadow:none!important}
+body #games .na-arena .na-head p{color:rgba(255,255,255,.92)!important}

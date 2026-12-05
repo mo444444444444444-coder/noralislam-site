@@ -1,0 +1,58 @@
+/* v428: شاشة الدخلة — ثابتة على قد الشاشة، كارت بعرض كامل، من غير سكرول */
+@media (max-width:760px){
+  .noor-welcome{
+    position:fixed!important;inset:0!important;
+    height:100dvh!important;max-height:100dvh!important;min-height:0!important;
+    overflow:hidden!important;display:block!important;box-sizing:border-box!important;
+    padding:calc(10px + env(safe-area-inset-top,0px)) 12px calc(10px + env(safe-area-inset-bottom,0px))!important;
+  }
+  .noor-welcome .welcome-layout{
+    display:flex!important;flex-direction:column!important;
+    width:100%!important;max-width:100%!important;height:100%!important;max-height:100%!important;
+    margin:0!important;gap:8px!important;justify-content:center!important;
+    align-items:stretch!important;overflow:hidden!important;direction:rtl!important;
+  }
+  .noor-welcome .welcome-portal-stage,
+  .noor-welcome .welcome-moon-stage,
+  .noor-welcome .welcome-lamp-stage{
+    flex:0 0 auto!important;width:100%!important;order:0!important;
+    height:19dvh!important;min-height:100px!important;max-height:19dvh!important;
+  }
+  .noor-welcome .welcome-card{
+    flex:0 0 auto!important;order:1!important;width:100%!important;max-width:100%!important;
+    box-sizing:border-box!important;padding:15px 16px 16px!important;border-radius:20px!important;
+    text-align:center!important;
+  }
+  .noor-welcome .welcome-emblem{display:none!important}
+  .noor-welcome .welcome-kicker{font-size:11.5px!important;display:inline-block!important;margin-bottom:6px!important}
+  .noor-welcome .welcome-card h1{font-size:31px!important;line-height:1.15!important;margin:0 0 6px!important;white-space:nowrap!important}
+  .noor-welcome .welcome-card p{
+    font-size:12.5px!important;line-height:1.6!important;margin:0 0 12px!important;
+    display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important;
+  }
+  .noor-welcome .welcome-actions{display:flex!important;flex-direction:column!important;gap:8px!important;margin:0!important}
+  .noor-welcome .welcome-start,
+  .noor-welcome .welcome-login{width:100%!important;min-height:48px!important;font-size:15px!important;box-sizing:border-box!important}
+  .noor-welcome .welcome-note{display:block!important;font-size:10.5px!important;margin-top:8px!important;line-height:1.4!important}
+  .noor-welcome .welcome-bottom{
+    position:static!important;flex:0 0 auto!important;margin-top:6px!important;
+    font-size:11px!important;padding:0!important;text-align:center!important;
+  }
+  .noor-welcome .portal-caption,.noor-welcome .portal-inscription{display:none!important}
+}
+
+/* v429: ضبط أزرار الدخلة */
+@media (max-width:760px){
+  .noor-welcome .welcome-actions{align-items:stretch!important}
+  .noor-welcome .welcome-login{
+    min-height:46px!important;max-height:46px!important;height:46px!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    padding:0 12px!important;line-height:1!important;
+  }
+  .noor-welcome .welcome-start{
+    min-height:50px!important;max-height:50px!important;height:50px!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;line-height:1!important;
+  }
+  .noor-welcome .welcome-note{margin-top:6px!important}
+  .noor-welcome .welcome-bottom{margin-top:2px!important;font-size:10.5px!important}
+}
